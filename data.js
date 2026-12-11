@@ -1,5 +1,5 @@
 window.BOX_OFFICE_DATA = {
-  "updatedAt": "2026-12-10 18:10 JST",
+  "updatedAt": "2026-12-11 19:45 JST",
   "dataThrough": "2026-10-01",
   "headline": "世界累計 $1149.68M、$1Bまであと$-149.68M。日本は10日50億チャレンジへ",
   "summary": {
