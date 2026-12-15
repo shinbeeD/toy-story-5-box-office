@@ -1,5 +1,5 @@
 window.BOX_OFFICE_DATA = {
-  "updatedAt": "2026-12-14 18:18 JST",
+  "updatedAt": "2026-12-16 00:13 JST",
   "dataThrough": "2026-10-01",
   "headline": "世界累計 $1149.68M、$1Bまであと$-149.68M。日本は10日50億チャレンジへ",
   "summary": {
@@ -948,10 +948,10 @@ window.BOX_OFFICE_DATA = {
       "adopted": 669.387547,
       "adoptedUnit": "USD million",
       "adoptedSourceStatus": "TN",
-      "alternate": 669.047476,
+      "alternate": 669.087612,
       "alternateUnit": "USD million",
       "alternateSourceStatus": "BOM",
-      "difference": 0.340071,
+      "difference": 0.299935,
       "differenceUnit": "USD million",
       "note": "The Numbersを採用。国別内訳はBox Office Mojoで補強。"
     },
@@ -960,10 +960,10 @@ window.BOX_OFFICE_DATA = {
       "adopted": 1149.682008,
       "adoptedUnit": "USD million",
       "adoptedSourceStatus": "TN",
-      "alternate": 1149.341937,
+      "alternate": 1149.382073,
       "alternateUnit": "USD million",
       "alternateSourceStatus": "BOM",
-      "difference": 0.340071,
+      "difference": 0.299935,
       "differenceUnit": "USD million",
       "note": "The Numbersを採用。BOMとの差は主に更新時刻差。BOMは国別確認に使用。"
     },
