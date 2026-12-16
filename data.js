@@ -1,14 +1,14 @@
 window.BOX_OFFICE_DATA = {
-  "updatedAt": "2026-12-16 00:13 JST",
+  "updatedAt": "2026-12-16 18:24 JST",
   "dataThrough": "2026-10-01",
-  "headline": "世界累計 $1149.68M、$1Bまであと$-149.68M。日本は10日50億チャレンジへ",
+  "headline": "世界累計 $1149.38M、$1Bまであと$-149.38M。日本は10日50億チャレンジへ",
   "summary": {
-    "worldwide": 1149.682008,
+    "worldwide": 1149.382073,
     "domestic": 480.294461,
-    "international": 669.387547,
+    "international": 669.087612,
     "latestDaily": 0.003281,
-    "worldDelta": 2.219794,
-    "billionProgress": 115,
+    "worldDelta": 1.919859,
+    "billionProgress": 114.9,
     "sourceStatus": "TN"
   },
   "forecast": {
@@ -446,9 +446,9 @@ window.BOX_OFFICE_DATA = {
       "date": "10/1",
       "label": "最新公表",
       "domestic": 480.294461,
-      "international": 669.387547,
-      "worldwide": 1149.682008,
-      "increase": 2.219794,
+      "international": 669.087612,
+      "worldwide": 1149.382073,
+      "increase": 1.919859,
       "status": "The Numbers更新値",
       "latest": true
     }
@@ -945,25 +945,25 @@ window.BOX_OFFICE_DATA = {
     },
     {
       "metric": "海外累計",
-      "adopted": 669.387547,
+      "adopted": 669.087612,
       "adoptedUnit": "USD million",
       "adoptedSourceStatus": "TN",
       "alternate": 669.087612,
       "alternateUnit": "USD million",
       "alternateSourceStatus": "BOM",
-      "difference": 0.299935,
+      "difference": 0,
       "differenceUnit": "USD million",
       "note": "The Numbersを採用。国別内訳はBox Office Mojoで補強。"
     },
     {
       "metric": "世界累計",
-      "adopted": 1149.682008,
+      "adopted": 1149.382073,
       "adoptedUnit": "USD million",
       "adoptedSourceStatus": "TN",
       "alternate": 1149.382073,
       "alternateUnit": "USD million",
       "alternateSourceStatus": "BOM",
-      "difference": 0.299935,
+      "difference": 0,
       "differenceUnit": "USD million",
       "note": "The Numbersを採用。BOMとの差は主に更新時刻差。BOMは国別確認に使用。"
     },
@@ -1001,7 +1001,7 @@ window.BOX_OFFICE_DATA = {
     "公開105日目の北米累計は$480.29M。同日比較では5作品中2位。",
     "第15週末は$0.02Mで前週比47.0%減。祝日週末後の平日推移を注視。",
     "10/1の日次興収は$0.00M、前週同曜日比238.0%減。競合ファミリー作品の流入下でも累計は着実に上積み。",
-    "海外累計は$669.39M、世界比58.2%。日本累計$14.56Mの反映で海外比率が上昇。",
+    "海外累計は$669.09M、世界比58.2%。日本累計$14.56Mの反映で海外比率が上昇。",
     "日本速報は2026/10/05 19:00時点で販売664、当日推定興収は約0.01億円（独立系含む）。",
     "同日比較には公開曜日・祝日・上映館数・為替差があるため、順位だけでなく下落率と海外比率を合わせて見る。"
   ],
