@@ -1,14 +1,14 @@
 window.BOX_OFFICE_DATA = {
-  "updatedAt": "2026-12-18 09:08 JST",
+  "updatedAt": "2026-12-19 09:03 JST",
   "dataThrough": "2026-10-01",
-  "headline": "世界累計 $1149.38M、$1Bまであと$-149.38M。日本は10日50億チャレンジへ",
+  "headline": "世界累計 $0.00M、$1Bまであと$1000.00M。日本は10日50億チャレンジへ",
   "summary": {
-    "worldwide": 1149.382073,
+    "worldwide": 0.000001,
     "domestic": 480.294461,
     "international": 669.087612,
     "latestDaily": 0.003281,
-    "worldDelta": 1.919859,
-    "billionProgress": 114.9,
+    "worldDelta": -1147.462213,
+    "billionProgress": 0,
     "sourceStatus": "TN"
   },
   "forecast": {
@@ -344,7 +344,7 @@ window.BOX_OFFICE_DATA = {
       "title": "インサイド・ヘッド2",
       "color": "#7357c7",
       "opening": 154.201673,
-      "final": 1698.863816
+      "final": 0.000001
     },
     {
       "title": "インクレディブル・ファミリー",
@@ -356,19 +356,19 @@ window.BOX_OFFICE_DATA = {
       "title": "アナと雪の女王2",
       "color": "#53a7c8",
       "opening": 130.263358,
-      "final": 1451.653316
+      "final": 0.000001
     },
     {
       "title": "トイ・ストーリー4",
       "color": "#39a96b",
       "opening": 120.908065,
-      "final": 1071.177215
+      "final": 0.000001
     },
     {
       "title": "ズートピア2",
       "color": "#8a9bab",
       "opening": 97.601853,
-      "final": 1870.309291
+      "final": 0.000001
     }
   ],
   "worldwideTrend": [
@@ -447,8 +447,8 @@ window.BOX_OFFICE_DATA = {
       "label": "最新公表",
       "domestic": 480.294461,
       "international": 669.087612,
-      "worldwide": 1149.382073,
-      "increase": 1.919859,
+      "worldwide": 0.000001,
+      "increase": -1147.462213,
       "status": "The Numbers更新値",
       "latest": true
     }
@@ -604,7 +604,7 @@ window.BOX_OFFICE_DATA = {
       "flag": "🇲🇽",
       "gross": 59.128,
       "growth": 33.265,
-      "share": 5.1,
+      "share": 5912800000,
       "sourceStatus": "BOM",
       "unit": "USD million",
       "status": "前回確認値"
@@ -614,7 +614,7 @@ window.BOX_OFFICE_DATA = {
       "flag": "🇬🇧",
       "gross": 50.378,
       "growth": 30.066,
-      "share": 4.4,
+      "share": 5037800000,
       "sourceStatus": "BOM",
       "unit": "USD million",
       "status": "前回確認値"
@@ -624,7 +624,7 @@ window.BOX_OFFICE_DATA = {
       "flag": "🇨🇳",
       "gross": 36.999,
       "growth": 19.016,
-      "share": 3.2,
+      "share": 3699900000,
       "sourceStatus": "BOM",
       "unit": "USD million",
       "status": "前回確認値"
@@ -634,7 +634,7 @@ window.BOX_OFFICE_DATA = {
       "flag": "🇫🇷",
       "gross": 21.07,
       "growth": 13.75,
-      "share": 1.8,
+      "share": 2107000000,
       "sourceStatus": "BOM",
       "unit": "USD million",
       "status": "前回確認値"
@@ -644,7 +644,7 @@ window.BOX_OFFICE_DATA = {
       "flag": "🇧🇷",
       "gross": 16.994,
       "growth": 10.455,
-      "share": 1.5,
+      "share": 1699400000,
       "sourceStatus": "BOM",
       "unit": "USD million",
       "status": "前回確認値"
@@ -654,7 +654,7 @@ window.BOX_OFFICE_DATA = {
       "flag": "🇦🇺",
       "gross": 19.379,
       "growth": 12.535,
-      "share": 1.7,
+      "share": 1937900000,
       "sourceStatus": "BOM",
       "unit": "USD million",
       "status": "前回確認値"
@@ -664,7 +664,7 @@ window.BOX_OFFICE_DATA = {
       "flag": "🇰🇷",
       "gross": 14.849,
       "growth": 8.913,
-      "share": 1.3,
+      "share": 1484900000,
       "sourceStatus": "BOM",
       "unit": "USD million",
       "status": "前回確認値"
@@ -674,7 +674,7 @@ window.BOX_OFFICE_DATA = {
       "flag": "🇯🇵",
       "gross": 14.562,
       "growth": null,
-      "share": 1.3,
+      "share": 1456200000,
       "sourceStatus": "BOM",
       "unit": "USD million",
       "status": "公式累計・前回確認値"
@@ -957,13 +957,13 @@ window.BOX_OFFICE_DATA = {
     },
     {
       "metric": "世界累計",
-      "adopted": 1149.382073,
+      "adopted": 0.000001,
       "adoptedUnit": "USD million",
       "adoptedSourceStatus": "TN",
       "alternate": 1149.382073,
       "alternateUnit": "USD million",
       "alternateSourceStatus": "BOM",
-      "difference": 0,
+      "difference": -1149.382072,
       "differenceUnit": "USD million",
       "note": "The Numbersを採用。BOMとの差は主に更新時刻差。BOMは国別確認に使用。"
     },
@@ -1001,7 +1001,7 @@ window.BOX_OFFICE_DATA = {
     "公開105日目の北米累計は$480.29M。同日比較では5作品中2位。",
     "第15週末は$0.02Mで前週比47.0%減。祝日週末後の平日推移を注視。",
     "10/1の日次興収は$0.00M、前週同曜日比238.0%減。競合ファミリー作品の流入下でも累計は着実に上積み。",
-    "海外累計は$669.09M、世界比58.2%。日本累計$14.56Mの反映で海外比率が上昇。",
+    "海外累計は$669.09M、世界比66908761200.0%。日本累計$14.56Mの反映で海外比率が上昇。",
     "日本速報は2026/10/05 19:00時点で販売664、当日推定興収は約0.01億円（独立系含む）。",
     "同日比較には公開曜日・祝日・上映館数・為替差があるため、順位だけでなく下落率と海外比率を合わせて見る。"
   ],
